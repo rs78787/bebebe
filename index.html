@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" />
+<style>
+  .svoyrazmery {
+    padding-left: 8rem !important;
+    padding-right: 8rem !important;
+    padding-top: 0.25rem !important;
+    padding-bottom: 0.25rem !important;
+  }
+  
+.navbar {
+  font-size: 0.85rem;
+  padding-left: 8.5rem !important;
+  padding-right: 8.5rem !important;
+  padding-top: 0.25rem !important;
+  padding-bottom: 0.25rem !important;
+}
+
+.dropdown-menu .dropdown-item {
+  padding-top: 0.3rem;
+  padding-bottom: 0.3rem; 
+  font-size: 0.9rem;  
+}
+
+<!-- Так как товар по ссылке из задания продан, я использовала другое объявление https://www.avito.ru/volgograd/telefony/panasonic_radio_telefon_7498550533 -->
+</style>
+</head>
+
+<body>
+<nav class="navbar navbar-expand-lg bg-dark border-bottom border-body" data-bs-theme="dark">
+  <div class="container d-flex justify-content-between">
+
+    <ul class="navbar-nav d-flex flex-row">
+      <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Для бизнеса</a>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#">Продавать</a></li>
+          <li><a class="dropdown-item" href="#">Покупать</a></li>
+          <li><a class="dropdown-item" href="#">Нанимать</a></li>
+        </ul>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="#">Карьера в Авито</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="#">Помощь</a>
+      </li>
+      <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Каталоги</a>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#">Каталоги автомобилей</a></li>
+          <li><a class="dropdown-item" href="#">Каталоги новостроек</a></li>
+        </ul>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="#">#яПомогаю</a>
+      </li> 
+
+      </ul>
+
+    <ul class="navbar-nav d-flex flex-row"> 
+
+      <a class="navbar-brand" href="#">
+      <i class="bi bi-heart-fill"></i> </a>
+
+      <a class="navbar-brand" href="#">
+      <i class="bi bi-bell-fill"></i> </a>
+
+      <a class="navbar-brand" href="#">
+      <i class="bi bi-chat-text-fill"></i> </a>
+
+      <a class="navbar-brand" href="#">
+      <i class="bi bi-basket-fill"></i> </a>
+    
+      <a class="nav-link" href="#">Мои объявления  </a>
+
+      <a class="navbar-brand" href="#">
+      <i class="bi bi-android"></i> </a>
+
+      <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Имя</a>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#">✰✰✰✰✰</a></li>
+          <li><hr class="dropdown-divider"></li>
+    <li><a class="dropdown-item" href="#">Мои объявления</a></li>
+    <li><a class="dropdown-item" href="#">Заказы</a></li>
+    <li><a class="dropdown-item" href="#">Мои отзывы</a></li>
+    <li><a class="dropdown-item" href="#">Избранное</a></li>
+    <li><a class="dropdown-item" href="#">Портал призов</a></li>
+    <li><a class="dropdown-item" href="#">Гараж</a></li>
+    <li><hr class="dropdown-divider"></li>
+    <li><a class="dropdown-item" href="#">Сообщения</a></li>
+    <li><a class="dropdown-item" href="#">Уведомления</a></li>
+    <li><hr class="dropdown-divider"></li>
+    <li><a class="dropdown-item" href="#">Кошелек</a></li>
+    <li><a class="dropdown-item" href="#">Платные услуги</a></li>
+    <li><a class="dropdown-item" href="#">Спецпредложения</a></li>
+    <li><hr class="dropdown-divider"></li>
+    <li><a class="dropdown-item" href="#">Адреса</a></li>
+    <li><a class="dropdown-item" href="#">Управление профилем</a></li>
+    <li><a class="dropdown-item" href="#">Защита профиля</a></li>
+    <li><a class="dropdown-item" href="#">Настройки</a></li>
+    <li><a class="dropdown-item" href="#">Авито Доставка</a></li>
+    <li><hr class="dropdown-divider"></li>
+    <li><a class="dropdown-item" href="#">Мои профили</a></li>
+    <li><a class="dropdown-item" href="#">㋛ +</a></li>
+    <li><hr class="dropdown-divider"></li>
+    <li><a class="dropdown-item" href="#">Выйти</a></li>
+        </ul>
+      </li>
+
+      
+
+    <a href="#" class="btn btn-primary" role="button">Разместить объявление</a>
+    </ul>
+
+
+  </div>
+</nav>
+
+
+<nav class="navbar navbar-expand-lg navbar-light bg-light">
+  <div class="container-fluid d-flex align-items-center">
+
+    <a class="nav-link fs-2 me-3" href="#">Авито</a>
+
+
+    <div class="dropdown me-3">
+      <button class="btn btn-primary dropdown-toggle" type="button" id="dropdownMenuButton"
+              data-bs-toggle="dropdown" aria-expanded="false">
+        Все категории
+      </button>
+      <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton">
+    <li><a class="dropdown-item" href="#">Транспорт</a></li>
+    <li><a class="dropdown-item" href="#">Недвижимость</a></li>
+    <li><a class="dropdown-item" href="#">Работа</a></li>
+    <li><a class="dropdown-item" href="#">Услуги</a></li>
+    <li><a class="dropdown-item" href="#">Личные вещи</a></li>
+    <li><a class="dropdown-item" href="#">Для дома и дачи</a></li>
+    <li><a class="dropdown-item" href="#">Запчасти и аксессуары</a></li>
+    <li><a class="dropdown-item" href="#">Электроника</a></li>
+    <li><a class="dropdown-item" href="#">Хобби и отдых</a></li>
+    <li><a class="dropdown-item" href="#">Животные</a></li>
+    <li><a class="dropdown-item" href="#">Бизнес и оборудование</a></li>
+      </ul>
+    </div>
+  
+    <form class="d-flex me-3" role="search">
+      <input class="form-control flex-grow-1 me-2" style="flex-grow: 1"type="search" placeholder="Поиск по объявлениям" aria-label="Search"/>
+      <button class="btn btn-outline-info" type="submit">Найти</button>
+    </form>
+
+    <span role="button" class="nav-link" data-bs-toggle="collapse" data-bs-target="#searchBar" aria-expanded="false" aria-controls="searchBar" style="cursor:pointer;">
+      Волгоград, район, радиус
+    </span>
+
+    <div class="collapse" id="searchBar">
+      <form class="d-flex mt-2">
+        <input class="form-control me-2" type="search" placeholder="Поиск..." aria-label="Search">
+        <button class="btn btn-outline-success" type="submit">Найти</button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+
+  </div>
+</nav>
+
+
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#"></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link" href="#">Главная</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Электроника</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Телефоны</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Стационарные телефоны</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+
+
+<nav class="navbar bg-light">
+  <div class="container d-flex">
+    <span class="fs-4 me-3">Panasonic радио телефон</span>
+    <span class="fs-4 me-3">299 Р</span>
+    <li class="nav-item dropdown">
+  <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    ...
+  </a>
+  <ul class="dropdown-menu">
+    <li><a class="dropdown-item" href="#">Добавить заметку</a></li>
+  </ul>
+</li>
+ <a class="navbar-brand" href="#">
+      <i class="bi bi-heart"></i> </a>
+</div>
+</nav>
+
+
+<div class="svoyrazmery">
+
+<div class="container">
+  <div class="row align-items-start">
+    
+    <div class="col-md-4">
+      <img src="телефон.webp" class="img-fluid" alt="Фото" style="max-height: 400px; width: 100%; object-fit: cover;">
+    </div>
+    
+    <div class="col-md-4 d-flex flex-column">
+      
+    <div class="mb-3 d-flex gap-2">
+      <a href="#" class="btn btn-primary flex-fill text-center">Купить с доставкой</a>
+      <a href="#" class="btn btn-primary flex-fill text-center">К корзине</a>
+    </div>
+
+       
+      <div>
+        <p>Доставка по Волгограду. От 1 дня, от 229 ₽ 1 ₽
+       Можно оплатить при получении</p>
+      <ul class="list-unstyled">
+      <li><a href="#">Об Авито Доставке</a></li>
+      <li><a href="#">Инна</a></li>
+      <li><a href="#">11 отзывов</a></li>
+      </ul>
+
+      <p>Частное лицо · На Авито c 2024 года</p>
+
+      <ul class="list-unstyled">
+      <li><a href="#">15 объявлений</a></li>
+      <li><a href="#">Подписаться</a></li>
+      </ul>
+
+      <span class="bg-primary text-white p-1 rounded">17 продаж с Авито Доставкой</span>
+      <span class="bg-primary text-white p-1 rounded">Документы проверены</span>
+      <span class="bg-primary text-white p-1 rounded">Эковклад: −66 кг CO₂</span>
+     
+      <p>Отвечает за несколько часов</p>
+  
+      </div>
+      
+     <div class="mb-3 d-flex gap-2">
+    <div class="dropdown flex-fill">
+    <button class="btn btn-light dropdown-toggle w-100" type="button" id="dropdownMenuButton" data-bs-toggle="dropdown" aria-expanded="false">
+      Показать телефон
+    </button>
+    <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton">
+      <li><a class="dropdown-item disabled" aria-disabled="true">8 936 ...</a></li>
+      <li><a class="dropdown-item" href="#">Инна</a></li>
+      <li><a class="dropdown-item" href="#">11 отзывов</a></li>
+      <li><a class="dropdown-item" href="#">Купить с доставкой</a></li>
+      <li><a class="dropdown-item" href="#">Побробнее</a></li>
+    </ul>
+  </div>
+
+  <a href="#" class="btn btn-light flex-fill text-center">Написать</a>
+</div>
+
+    </div>
+    <div class="col-md-4">
+      <a href="#" target="_blank" rel="noopener noreferrer">
+      <img src="orig.webp" class="img-fluid" alt="Реклама" style="max-height: 400px; width: 100%; object-fit: cover;">
+      </a>
+    </div>
+
+  
+</div>
+
+<p class="fw-bold fs-3 mb-2">
+  Характеристики
+</p>
+
+<p class= "mb-5">
+  Состояние: Б/у
+</p>
+
+<p class="fw-bold fs-3 mb-2">
+  Описание
+</p>
+
+<p class= "mb-5">
+Отпpавлю по пoлной oплате на карту . B обьявлeнии стaвлю 10 руб и вы oфоpмляете доcтaвку. Bы пoлучитe именно ту вещь чтo указана в обьявлeнии. Kто сомневаeтся читайте отзывы. я дopожу cвoими пoкупaтeлями.
+ЕСЛИ BСЁ-ЖE ЕСТЬ CОМHEНИЯ ПOСMOТPИTЕ ПOЖАЛУЙСTА ДРУГИE ОБЬЯВЛЕНИЯ С УДОБНОЙ ДЛЯ BАС  ДОСТАВКОЙ.
+</p> 
+
+<p class="fw-bold fs-3 mb-2">
+  Местоположение
+</p>
+
+<p class= "mb-5">
+  г.о. Волгоград
+</p>
+
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>
